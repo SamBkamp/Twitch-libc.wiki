@@ -1,0 +1,30 @@
+setupauth()
+
+#### NAME
+setupauth - logs in to the twitch IRC servers
+
+#### SYNOPSIS
+```c
+#include "twitchlib.h"
+setupauth(int sockfd, const char* oauth, const char* nick, const char* output, int length);
+```
+#### DESCRIPTION
+setupauth logs you in as a client to the twitch IRC. 
+
+setupauth expects `sockfd` to be the file descriptor of the socket used to 
+connect to the twitch irc. 
+
+`oauth` is the oauth key that you can get [here](https://twitchapps.com/tmi/). 
+*Note: 'oauth:' is part of the oauth key*
+
+`nick` is the nickname of your bot, this is a requirement from twitch however it does not affect the name of your twitch bot. It will assume the name of the account linked to the oauth key.
+
+output is the buffer where the response from the IRC chat will be stored into. It will copy a maximum of `length` into the buffer.
+
+You can pass the value `NULL` to `output` if you don't need the return string. 
+
+#### RETURN VALUE
+On success, the integer 0 is returned. 
+
+On error, -1 is returned and errno is set appropriately.
+
