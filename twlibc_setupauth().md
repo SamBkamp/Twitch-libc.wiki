@@ -1,17 +1,17 @@
 setupauth()
 
 #### NAME
-setupauth - logs in to the twitch IRC servers
+twlibc_setupauth - logs in to the twitch IRC servers
 
 #### SYNOPSIS
 ```c
 #include "twitchlib.h"
-setupauth(int sockfd, const char* oauth, const char* nick, const char* output, int length);
+twlibc_setupauth(int sockfd, const char* oauth, const char* nick, const char* output, int length);
 ```
 #### DESCRIPTION
-setupauth logs you in as a client to the twitch IRC. 
+twlibc_setupauth logs you in as a client to the twitch IRC. 
 
-setupauth expects `sockfd` to be the file descriptor of the socket used to 
+twlibc_setupauth expects `sockfd` to be the file descriptor of the socket used to 
 connect to the twitch irc. 
 
 `oauth` is the oauth key that you can get [here](https://twitchapps.com/tmi/). 
