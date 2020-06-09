@@ -15,6 +15,8 @@ twlibc_msgchannel() expects `sockfd` to be the file descriptor of the socket use
 
 **Note:** `channel` is expected to be prepended with the '#'; eg. `#shroud` if you want to connect to Shrouds twitch chat. 
 
+**Note 2:** if you are using SSL, you can pass NULL to the sockfd because its not used.
+
 #### RETURN VALUE
 On success, the integer 0 is returned. 
 
