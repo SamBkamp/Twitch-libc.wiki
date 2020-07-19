@@ -6,7 +6,7 @@ twlibc_setupauth - logs in to the twitch IRC servers
 #### SYNOPSIS
 ```c
 #include "twitchlib.h"
-twlibc_setupauth(twitch_connection twconn,
+twlibc_setupauth(twitch_connection* twconn,
                  const char* oauth,
                  const char* nick, 
                  const char* output, 
