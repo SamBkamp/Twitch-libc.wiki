@@ -4,15 +4,15 @@ twlibc_init - initializes the socket with the twitch irc.
 #### SYNOPSIS
 ```c
 #include "twitchlib.h"
-int twlibc_init(SSL* ssl);
+twitch_connection* twlibc_init(int usingSSL);
 ```
 #### DESCRIPTION
-initializes a socket with twitch servers and returns a file descriptor that is write() and read()'able. This function accepts an SSL variable as argument should you chose to use SSL with the library. Pass NULL or leave it empty if you don't need to use SSL. 
+the `twlibc_init()` function returns a struct of type `twitch_connection` that contains all the connection information that is used by the library to interface with the twitch irc servers. 
 
-initializing several sockets has not been tested yet but I assume it leads to undefined behavior.
+twlibc_init() expects to be passed one integer, 0 or 1 for the non-SSL and SSL connections respectively. 
 
 #### RETURN VALUE
-On success, a file descriptor is returned. 
+On success, a struct of type `twitch_connection` is returned .
 
 On error, -1 is returned and errno is set appropriately.
 
