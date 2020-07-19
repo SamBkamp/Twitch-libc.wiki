@@ -4,13 +4,12 @@ twlibc_joinchannel - Join a channel
 #### SYNOPSIS
 ```c
 #include "twitchlib.h"
-int twlibc_joinchannel(int sockfd, const char* channel, char output, int length);
+int twlibc_joinchannel(twitch_connection* twconn, const char* channel, char output, int length);
 ```
 #### DESCRIPTION
 twlibc_joinchannel joins the channel referenced by `channel`. 
 
-twlibc_joinchannel() expects `sockfd` (unless youre using SSL) to be the file descriptor of the socket used to 
-connect to the twitch irc. 
+twlibc_joinchannel() expects `twconn` to be the struct returned by the `twlibc_init()` function. 
 
 output is the buffer where the response from the IRC chat will be stored into. It will copy a maximum of `length` into the buffer.
 
