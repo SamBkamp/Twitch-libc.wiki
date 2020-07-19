@@ -6,13 +6,12 @@ twlibc_leavechannel - leaves a channel
 #### SYNOPSIS
 ```c
 #include "twitchlib.h"
-int twlibc_leavechannel(int sockfd, const char* channel, char output, int length);
+int twlibc_leavechannel(twitch_connection* twconn, const char* channel, char output, int length);
 ```
 #### DESCRIPTION
 twlibc_leavechannel leaves a channel referenced by `channel`. 
 
-twlibc_leavechannel() expects `sockfd` to be the file descriptor of the socket used to 
-connect to the twitch irc. 
+twlibc_leavechannel() expects `twconn` to be the struct returned by the `twlibc_init()` function. 
 
 output is the buffer where the response from the IRC chat will be stored into. It will copy a maximum of `length` into the buffer.
 
