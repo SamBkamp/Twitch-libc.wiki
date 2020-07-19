@@ -9,4 +9,4 @@ A detailed version of the twitch IRC documentation can be found [here](https://d
 
 - To be able to read from a twitch channel you first need to join in, however to send a message to a twitch channel you do not necessarily have to be joined in the channel
 -  The twitch IRC will send a `ping` to your connected client once about every 5 minutes, as this library does not interact with the messages sent from the twitch servers, the library **will not** respond to those pings.
-- This library supports SSL via the C openSSL library. Although the way ive written this *might* change in the near future. There won't be any security updates though so itll just be a programmer ux update. 
+- This library supports SSL via the C openSSL library.
