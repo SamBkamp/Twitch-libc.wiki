@@ -6,13 +6,12 @@ twlibc_setupauth - logs in to the twitch IRC servers
 #### SYNOPSIS
 ```c
 #include "twitchlib.h"
-twlibc_setupauth(int sockfd, const char* oauth, const char* nick, const char* output, int length);
+twlibc_setupauth(twitch_connection twconn, const char* oauth, const char* nick, const char* output, int length);
 ```
 #### DESCRIPTION
 twlibc_setupauth logs you in as a client to the twitch IRC. 
 
-twlibc_setupauth expects `sockfd` to be the file descriptor of the socket used to 
-connect to the twitch irc. 
+twlibc_setupauth expects `twconn` to be the struct that is returned from twlibc_init() function.
 
 `oauth` is the oauth key that you can get [here](https://twitchapps.com/tmi/). 
 *Note: 'oauth:' is part of the oauth key*
