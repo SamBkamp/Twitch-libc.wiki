@@ -13,8 +13,11 @@ typedef struct{
 ```
 #### DESCRIPTION
 `ctx` contains the SSL_CTX instance
+
 `ssl` contains the SSL instance
+
 `socket` contains the File Descriptor for the socket
+
 `usingSSL` either 1 or 0, showing if the struct was initialized using SSL
 
 
